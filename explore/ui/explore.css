@@ -1,0 +1,51 @@
+/* Explorable layout. Colours, type and buttons come from ui/styles.css. */
+html, body.explore { height: auto; }
+body.explore { font-size: 16px; }
+.ex { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; display: grid; gap: 32px; }
+.ex h1 { font: 400 clamp(32px, 6vw, 52px)/1.05 var(--f-display); margin: 8px 0 12px; }
+.ex h2 { margin-bottom: 12px; }
+.ex h3 { font: 600 15px/1.3 var(--f-ui); margin-bottom: 4px; }
+.ex-brand { display: flex; align-items: center; gap: 8px; }
+.ex-fiction { margin-top: 12px; padding: 10px 12px; background: var(--slip); border: 1px solid var(--slip-edge); border-radius: var(--r-md); }
+.ex-sheet { background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--r-md); padding: 20px; }
+.ex-claim { font: 400 clamp(21px, 3.5vw, 28px)/1.35 var(--f-text); }
+.ex-parts { margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.ex-parts li { border-top: 1px solid var(--rule); padding-top: 8px; display: grid; gap: 2px; }
+.ex-part-status { color: var(--ink-2); font-size: 14px; }
+.ex-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.ex .btn { min-height: 44px; font-size: 14px; }
+.ex .btn[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.ex-step { margin-top: 12px; }
+.ex fieldset { border: 0; margin: 0; padding: 0; }
+.ex legend { padding: 0; margin-bottom: 8px; font-weight: 600; }
+.ex-lab { margin-bottom: 12px !important; }
+.ex-none { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+.ex-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 12px; }
+.ex-card { background: var(--slip); border: 2px solid var(--slip-edge); border-radius: var(--r-md); padding: 12px; display: grid; gap: 8px; align-content: start; }
+.ex-card.is-on { border-color: var(--ink); }
+.ex-card.is-faulty { border-style: dashed; }
+.ex-card-head { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; min-height: 44px; }
+.ex-card-head span { display: grid; }
+.ex-card-head .muted { font-size: 13px; }
+.ex input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--ink); flex: none; }
+.ex blockquote { font: 400 18px/1.4 var(--f-text); }
+.ex-context { font-size: 13px; color: var(--ink-2); }
+.ex-reading { border-top: 1px solid var(--slip-edge); padding-top: 8px; font-size: 14px; }
+.ex-tag { justify-self: start; display: inline-block; font-style: normal; font-weight: 600; font-size: 12px; padding: 2px 8px; border-radius: var(--r-sm); border: 1px solid currentColor; width: fit-content; }
+.ex-tag-weak { color: var(--c-partial); background: var(--w-partial); }
+.ex-tag-fault { color: var(--c-contradicted); background: var(--w-contradicted); }
+.ex-predict { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 12px !important; }
+.ex-predict label { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; }
+.ex [role="status"] > * { margin-top: 18px; }
+.ex-verdict { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font: 400 34px/1.15 var(--f-display); color: var(--c); background: var(--w); padding: 12px 14px; border-radius: var(--r-md); margin: 4px 0 10px; }
+.ex-neutral { --c: var(--ink); --w: transparent; border: 1px dashed var(--rule-strong); }
+.ex-note { margin-top: 12px; padding: 12px 14px; border-left: 4px solid; border-radius: var(--r-sm); display: grid; gap: 6px; }
+.ex-weak { border-color: var(--c-partial); background: var(--w-partial); }
+.ex-combined { border-color: var(--focus); background: #e8eefb; }
+.ex-fault { border-color: var(--c-contradicted); background: var(--w-contradicted); }
+.ex-engine { margin-top: 16px; border-top: 1px solid var(--rule); padding-top: 12px; }
+.ex-basis { display: block; font-size: 13px; color: var(--ink-2); }
+.ex summary { cursor: pointer; min-height: 32px; }
+.ex-limits { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 12px; margin-bottom: 12px; padding: 0; }
+.ex-limits li { background: var(--panel); border: 1px solid var(--rule); border-radius: var(--r-md); padding: 14px; }
+.ex :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
