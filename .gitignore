@@ -1,0 +1,12 @@
+node_modules/
+dist/
+runs/
+.parcel-cache/
+.vite/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+*.log
+test-results/
+playwright-report/
