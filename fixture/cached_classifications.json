@@ -1,0 +1,18 @@
+[
+  {
+    "claim_anchor": "Participants reported high satisfaction, with 87% describing the service as \"excellent.\"",
+    "span_anchor": "On page two of the survey instrument, 87% of respondents rated the service \"good\" or \"excellent\".",
+    "relationship_type": "partially_supports",
+    "entailed_parts": [0]
+  },
+  {
+    "claim_anchor": "The pilot reduced ER utilization in the comparison county.",
+    "span_anchor": "ER utilization fell 41% in the comparison county.",
+    "relationship_type": "supports"
+  },
+  {
+    "claim_anchor": "Over 80% of survey respondents rated the program positively.",
+    "span_anchor": "On page two of the survey instrument, 87% of respondents rated the service \"good\" or \"excellent\".",
+    "relationship_type": "supports"
+  }
+]

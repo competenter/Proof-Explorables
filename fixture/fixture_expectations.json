@@ -1,0 +1,432 @@
+{
+  "fixture_id": "canonical_9claim_v1",
+  "document": {
+    "path": "fixture/report_under_audit.md",
+    "content_hash": "da44b0c76b9030a945bb3edd23ae1bf7d01e2fc44c03e3626b442d6d38933f19"
+  },
+  "sources": [
+    {
+      "source_id": "src_A",
+      "path": "fixture/sources/source_A.md",
+      "content_hash": "0f38ee445998ea0509425c8e99385c27defb005fd805093113b960915ce04296"
+    },
+    {
+      "source_id": "src_B",
+      "path": "fixture/sources/source_B.md",
+      "content_hash": "df2e2d1d5359e5182c361f191ee3f56202abf10d1c492a175251917fb9726859"
+    },
+    {
+      "source_id": "src_C",
+      "path": "fixture/sources/source_C.md",
+      "content_hash": "aaebbbfcd650087a43b139ea7a7c335cbeb5e6d2dffaf0c32171399d3b08eca7"
+    },
+    {
+      "source_id": "src_D",
+      "path": "fixture/sources/source_D.md",
+      "content_hash": "5e077f16c5c505df89686ea2efab82c97e18420ebae4eb3612783cf5bd53cbf7"
+    },
+    {
+      "source_id": "src_E",
+      "path": "fixture/sources/source_E.md",
+      "content_hash": "35bb24e62f66f63bfdabad5f5f786507b1cab165ad1f3a203470d89c948f5a06"
+    }
+  ],
+  "expected_claims": [
+    {
+      "claim_id": "cl_0001",
+      "text_contains": "The mobile clinic program reduced emerge",
+      "claim_anchor": "The mobile clinic program reduced emerge",
+      "claim_type": "numerical",
+      "excluded_reason": null,
+      "checkable": true,
+      "atomic_parts": [
+        "The mobile clinic program reduced emergency-room visits by 42% among enrolled patients."
+      ]
+    },
+    {
+      "claim_id": "cl_0002",
+      "text_contains": "Participants reported high satisfaction,",
+      "claim_anchor": "Participants reported high satisfaction,",
+      "claim_type": "numerical",
+      "excluded_reason": null,
+      "checkable": true,
+      "atomic_parts": [
+        "Participants reported high satisfaction",
+        "with 87% describing the service as \"excellent.\""
+      ]
+    },
+    {
+      "claim_id": "cl_0003",
+      "text_contains": "The program's success was driven by its ",
+      "claim_anchor": "The program's success was driven by its ",
+      "claim_type": "factual",
+      "excluded_reason": null,
+      "checkable": true,
+      "atomic_parts": [
+        "The program's success was driven by its innovative transportation vouchers."
+      ]
+    },
+    {
+      "claim_id": "cl_0004",
+      "text_contains": "Mobile clinics are more cost-effective t",
+      "claim_anchor": "Mobile clinics are more cost-effective t",
+      "claim_type": "comparison",
+      "excluded_reason": null,
+      "checkable": true,
+      "atomic_parts": [
+        "Mobile clinics are more cost-effective than fixed clinics in rural areas."
+      ]
+    },
+    {
+      "claim_id": "cl_0005",
+      "text_contains": "The program served 3,400 patients across",
+      "claim_anchor": "The program served 3,400 patients across",
+      "claim_type": "numerical",
+      "excluded_reason": null,
+      "checkable": true,
+      "atomic_parts": [
+        "The program served 3,400 patients across twelve counties in 2026."
+      ]
+    },
+    {
+      "claim_id": "cl_0006",
+      "text_contains": "Dr. Elena Vasquez, the program's medical",
+      "claim_anchor": "Dr. Elena Vasquez, the program's medical",
+      "claim_type": "attribution",
+      "excluded_reason": null,
+      "checkable": true,
+      "atomic_parts": [
+        "Dr. Elena Vasquez, the program's medical director, praised the results as unprecedented."
+      ]
+    },
+    {
+      "claim_id": "cl_0007",
+      "text_contains": "We expect the model to be adopted statew",
+      "claim_anchor": "We expect the model to be adopted statew",
+      "claim_type": null,
+      "excluded_reason": "prediction",
+      "checkable": false,
+      "atomic_parts": [
+        "We expect the model to be adopted statewide by 2027."
+      ]
+    },
+    {
+      "claim_id": "cl_0008",
+      "text_contains": "Over 80% of survey respondents rated the",
+      "claim_anchor": "Over 80% of survey respondents rated the",
+      "claim_type": "numerical",
+      "excluded_reason": null,
+      "checkable": true,
+      "atomic_parts": [
+        "Over 80% of survey respondents rated the program positively."
+      ]
+    },
+    {
+      "claim_id": "cl_0009",
+      "text_contains": "The pilot reduced ER utilization in the ",
+      "claim_anchor": "The pilot reduced ER utilization in the ",
+      "claim_type": "factual",
+      "excluded_reason": null,
+      "checkable": true,
+      "atomic_parts": [
+        "The pilot reduced ER utilization in the comparison county."
+      ]
+    }
+  ],
+  "expected_relationships": [
+    {
+      "claim_id": "cl_0001",
+      "claim_anchor": "The mobile clinic program reduced emerge",
+      "source_id": "src_A",
+      "quote_contains": "Mobile clinics reduced ER visits by 24% ",
+      "relationship_type": "contradicts",
+      "reasoning_basis": "mechanical_number_check",
+      "mismatch_type": "numerical",
+      "insufficiency_reason": null,
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0001",
+      "claim_anchor": "The mobile clinic program reduced emerge",
+      "source_id": "src_C",
+      "quote_contains": "The Community Health Program included tr",
+      "relationship_type": "related_insufficient",
+      "reasoning_basis": "ai_entailment",
+      "mismatch_type": "none",
+      "insufficiency_reason": "correlation, not causation",
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0001",
+      "claim_anchor": "The mobile clinic program reduced emerge",
+      "source_id": "src_A",
+      "quote_contains": "ER utilization fell 41% in the compariso",
+      "relationship_type": "related_insufficient",
+      "reasoning_basis": "mechanical_scope_check",
+      "mismatch_type": "scope",
+      "insufficiency_reason": "relevant but scope-incompatible (and numerically incompatible)",
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0001",
+      "claim_anchor": "The mobile clinic program reduced emerge",
+      "source_id": "src_B",
+      "quote_contains": "On page two of the survey instrument, 87",
+      "relationship_type": "related_insufficient",
+      "reasoning_basis": "mechanical_scope_check",
+      "mismatch_type": "scope",
+      "insufficiency_reason": "relevant but scope-incompatible",
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0002",
+      "claim_anchor": "Participants reported high satisfaction,",
+      "source_id": "src_B",
+      "quote_contains": "On page two of the survey instrument, 87",
+      "relationship_type": "partially_supports",
+      "reasoning_basis": "ai_partial_entailment",
+      "mismatch_type": "none",
+      "insufficiency_reason": null,
+      "atomic_support_parts": [
+        0
+      ]
+    },
+    {
+      "claim_id": "cl_0002",
+      "claim_anchor": "Participants reported high satisfaction,",
+      "source_id": "src_A",
+      "quote_contains": "Mobile clinics reduced ER visits by 24% ",
+      "relationship_type": "related_insufficient",
+      "reasoning_basis": "mechanical_scope_check",
+      "mismatch_type": "scope",
+      "insufficiency_reason": "relevant but scope-incompatible",
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0003",
+      "claim_anchor": "The program's success was driven by its ",
+      "source_id": "src_C",
+      "quote_contains": "The Community Health Program included tr",
+      "relationship_type": "related_insufficient",
+      "reasoning_basis": "ai_entailment",
+      "mismatch_type": "none",
+      "insufficiency_reason": "correlation, not causation",
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0003",
+      "claim_anchor": "The program's success was driven by its ",
+      "source_id": "src_C",
+      "quote_contains": "Transportation vouchers were one of seve",
+      "relationship_type": "related_insufficient",
+      "reasoning_basis": "ai_entailment",
+      "mismatch_type": "none",
+      "insufficiency_reason": "correlation, not causation",
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0005",
+      "claim_anchor": "The program served 3,400 patients across",
+      "source_id": "src_D",
+      "quote_contains": "The ledger records 3,400 unique patients",
+      "relationship_type": "contradicts",
+      "reasoning_basis": "mechanical_entity_check",
+      "mismatch_type": "entity",
+      "insufficiency_reason": null,
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0005",
+      "claim_anchor": "The program served 3,400 patients across",
+      "source_id": "src_A",
+      "quote_contains": "An earlier draft of this section circula",
+      "relationship_type": "related_insufficient",
+      "reasoning_basis": "ai_entailment",
+      "mismatch_type": "none",
+      "insufficiency_reason": "correlation, not causation",
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0006",
+      "claim_anchor": "Dr. Elena Vasquez, the program's medical",
+      "source_id": "src_E",
+      "quote_contains": "Dr. Marcus Webb praised the results of t",
+      "relationship_type": "contradicts",
+      "reasoning_basis": "mechanical_entity_check",
+      "mismatch_type": "entity",
+      "insufficiency_reason": null,
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0008",
+      "claim_anchor": "Over 80% of survey respondents rated the",
+      "source_id": "src_B",
+      "quote_contains": "On page two of the survey instrument, 87",
+      "relationship_type": "supports",
+      "reasoning_basis": "ai_entailment",
+      "mismatch_type": "none",
+      "insufficiency_reason": null,
+      "atomic_support_parts": [
+        0
+      ]
+    },
+    {
+      "claim_id": "cl_0008",
+      "claim_anchor": "Over 80% of survey respondents rated the",
+      "source_id": "src_A",
+      "quote_contains": "Mobile clinics reduced ER visits by 24% ",
+      "relationship_type": "related_insufficient",
+      "reasoning_basis": "mechanical_scope_check",
+      "mismatch_type": "scope",
+      "insufficiency_reason": "relevant but scope-incompatible",
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0008",
+      "claim_anchor": "Over 80% of survey respondents rated the",
+      "source_id": "src_A",
+      "quote_contains": "ER utilization fell 41% in the compariso",
+      "relationship_type": "related_insufficient",
+      "reasoning_basis": "mechanical_scope_check",
+      "mismatch_type": "scope",
+      "insufficiency_reason": "relevant but scope-incompatible",
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0009",
+      "claim_anchor": "The pilot reduced ER utilization in the ",
+      "source_id": "src_A",
+      "quote_contains": "ER utilization fell 41% in the compariso",
+      "relationship_type": "supports",
+      "reasoning_basis": "ai_entailment",
+      "mismatch_type": "none",
+      "insufficiency_reason": null,
+      "atomic_support_parts": [
+        0
+      ]
+    },
+    {
+      "claim_id": "cl_0009",
+      "claim_anchor": "The pilot reduced ER utilization in the ",
+      "source_id": "src_A",
+      "quote_contains": "However, ER utilization in the compariso",
+      "relationship_type": "contradicts",
+      "reasoning_basis": "mechanical_entity_check",
+      "mismatch_type": "negation",
+      "insufficiency_reason": null,
+      "atomic_support_parts": null
+    },
+    {
+      "claim_id": "cl_0009",
+      "claim_anchor": "The pilot reduced ER utilization in the ",
+      "source_id": "src_A",
+      "quote_contains": "Mobile clinics reduced ER visits by 24% ",
+      "relationship_type": "related_insufficient",
+      "reasoning_basis": "mechanical_scope_check",
+      "mismatch_type": "scope",
+      "insufficiency_reason": "relevant but scope-incompatible",
+      "atomic_support_parts": null
+    }
+  ],
+  "expected_results": [
+    {
+      "claim_id": "cl_0001",
+      "verdict": "CONTRADICTED",
+      "mismatch_type": "numerical"
+    },
+    {
+      "claim_id": "cl_0002",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "mismatch_type": "none"
+    },
+    {
+      "claim_id": "cl_0003",
+      "verdict": "INSUFFICIENT",
+      "mismatch_type": "none"
+    },
+    {
+      "claim_id": "cl_0004",
+      "verdict": "UNSUPPORTED",
+      "mismatch_type": "none"
+    },
+    {
+      "claim_id": "cl_0005",
+      "verdict": "CONTRADICTED",
+      "mismatch_type": "entity"
+    },
+    {
+      "claim_id": "cl_0006",
+      "verdict": "CONTRADICTED",
+      "mismatch_type": "entity"
+    },
+    {
+      "claim_id": "cl_0008",
+      "verdict": "SUPPORTED",
+      "mismatch_type": "none"
+    },
+    {
+      "claim_id": "cl_0009",
+      "verdict": "CONTRADICTED",
+      "mismatch_type": "negation"
+    }
+  ],
+  "expected_ribbon": {
+    "total": 9,
+    "supported": 1,
+    "partially_supported": 1,
+    "contradicted": 4,
+    "insufficient": 1,
+    "unsupported": 1,
+    "not_checkable": 1
+  },
+  "adversarial_case_map": {
+    "A": [
+      "cl_0006"
+    ],
+    "B": [
+      "cl_0002"
+    ],
+    "C": [
+      "cl_0009"
+    ],
+    "D": [
+      "cl_0001"
+    ],
+    "E": [
+      "cl_0005",
+      "cl_0006"
+    ],
+    "F": [
+      "cl_0005"
+    ],
+    "G": [
+      "cl_0002",
+      "cl_0001"
+    ],
+    "H": [
+      "cl_0003"
+    ],
+    "I": [
+      "cl_0004"
+    ],
+    "J": [
+      "cl_0009"
+    ]
+  },
+  "distractor_regression": {
+    "claim_id": "cl_0001",
+    "distractor_span": {
+      "source_id": "src_A",
+      "quote": "ER utilization fell 41% in the comparison county"
+    },
+    "forbidden": {
+      "relationship_types": [
+        "supports",
+        "partially_supports"
+      ]
+    },
+    "required_on_claim_9": {
+      "relationship_type": "supports"
+    }
+  }
+}
