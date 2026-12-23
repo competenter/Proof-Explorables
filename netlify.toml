@@ -1,0 +1,7 @@
+# Static site: both pages are built into dist/ and served from the domain root.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
